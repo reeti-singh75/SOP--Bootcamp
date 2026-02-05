@@ -1,0 +1,19 @@
+body {
+  font-family: Arial;
+}
+
+#content div {
+  padding: 20px;
+  margin: 10px;
+  background: #eee;
+}
+
+#message {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 10px;
+  display: none;
+}

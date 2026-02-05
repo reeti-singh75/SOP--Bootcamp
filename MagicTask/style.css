@@ -1,0 +1,140 @@
+:root {
+    --magic-gold: #ff9d00;
+    --magic-glow: rgba(255, 157, 0, 0.6);
+    --magic-red: #ff4d4d;
+    --glass-bg: rgba(15, 8, 5, 0.8);
+}
+
+body {
+    background: url('accets/waterfall-magical.webp') no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: 'Cinzel', serif;
+}
+
+/* Glass Card Design */
+.scroll-container {
+    background: var(--glass-bg);
+    width: 420px;
+    padding: 50px 30px;
+    border-radius: 40px;
+    border: 3px solid var(--magic-gold);
+    box-shadow: 0 0 30px var(--magic-glow), inset 0 0 20px var(--magic-glow);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    position: relative;
+}
+
+/* Corner Decorations */
+.ornament {
+    position: absolute;
+    font-size: 35px;
+    color: var(--magic-gold);
+    text-shadow: 0 0 10px var(--magic-gold);
+}
+.top-left { top: 15px; left: 20px; transform: rotate(-45deg); }
+.bottom-right { bottom: 15px; right: 20px; transform: rotate(135deg); }
+
+h1 {
+    color: #fff;
+    text-shadow: 0 0 15px var(--magic-gold);
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+h3 {
+    font-family: 'Great Vibes', cursive;
+    color: #ffcc66;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+/* Input & Button Styling */
+.input-box {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid var(--magic-gold);
+    border-radius: 50px;
+    padding: 5px 5px 5px 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px rgba(255, 157, 0, 0.2);
+}
+
+input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffd700;
+    flex: 1;
+    font-size: 1rem;
+}
+
+.cast-btn {
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle, #2ecc71, #1b5e20);
+    border: 2px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 15px #2ecc71;
+    font-size: 1.4rem;
+    transition: 0.4s ease;
+}
+
+.cast-btn:hover {
+    transform: rotate(360deg) scale(1.1);
+}
+
+/* Todo List Styling */
+#todo-list {
+    list-style: none;
+    padding: 0;
+    max-height: 280px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    background: rgba(255, 255, 255, 0.07);
+    border-left: 4px solid var(--magic-gold);
+    margin-bottom: 10px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.delete-btn {
+    color: var(--magic-red);
+    border: 1.5px solid var(--magic-red);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.9rem;
+    box-shadow: 0 0 8px var(--magic-red);
+}
+
+.delete-btn:hover {
+    background: var(--magic-red);
+    color: white;
+}
+
+/* Custom Scrollbar */
+#todo-list::-webkit-scrollbar { width: 4px; }
+#todo-list::-webkit-scrollbar-thumb { background: var(--magic-gold); }
